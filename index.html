@@ -45,11 +45,48 @@
   </div>
 </section>
 
-<section id="work" class="section">
+<section id="work" class="section invert">
+  <div class="wrap">
+    <div class="head">
+      <div class="title">
+        <p class="eyebrow">Studio work · 01</p>
+        <h2>Estoc Studios<br>Anno Dominis</h2>
+      </div>
+      <p>A co op survival RPG for Steam, 1 to 4 players over a listen server. As a freelance gameplay programmer I work across the game on mechanics, UI, replication and multiplayer bug fixing, delivered task by task with code review from the studio lead. <a href="https://alessandromidio.my.canva.site/estocstudios" target="_blank" rel="noopener">Estoc Studios ↗</a></p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <p class="eyebrow">Multiplayer</p>
+        <h3>Replicated campfire</h3>
+        <p>A rest point players share: claim a seat, sit down in sync for everyone in the session, and open a menu to rest, level up or craft.</p>
+        <ul>
+          <li>Server authoritative seat claiming, so each free seat goes to one player only</li>
+          <li>Sit, idle and stand montages kept in sync between host and clients</li>
+          <li>In world menu layered over a shared HUD used by 22 crafting stations, without modifying it</li>
+        </ul>
+        <div class="tags"><span>Blueprints</span><span>Replication</span><span>UMG</span></div>
+        <div class="links"><a href="https://m.twitch.tv/videos/2944310254" target="_blank" rel="noopener">Watch it live on Twitch ↗</a></div>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Networking</p>
+        <h3>Multiplayer bug fixing</h3>
+        <p>Bugs that only show up on clients, each fix tested on both host and client before it ships.</p>
+        <ul>
+          <li>Client locomotion: walk speed and rotation computed on the owning client, removing a per tick RPC</li>
+          <li>Loot chest state replicated with RepNotify, so every player sees the same chest</li>
+          <li>Bow ammo validation with client feedback, and an event driven crafting UI</li>
+        </ul>
+        <div class="tags"><span>Replication</span><span>RPCs</span><span>Debugging</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap">
     <div class="head big">
       <div class="title">
-        <p class="eyebrow">Featured project · 01</p>
+        <p class="eyebrow">Featured project · 02</p>
         <h2>Oceans Palette</h2>
       </div>
       <p>An underwater exploration game made by an indie team. I am the C++ gameplay programmer, responsible for character control, animation, UI architecture and core gameplay systems.</p>
@@ -126,7 +163,7 @@
   <div class="wrap">
     <div class="head">
       <div class="title">
-        <p class="eyebrow">Studio work · 02</p>
+        <p class="eyebrow">Studio work · 03</p>
         <h2>Khrönmière Entertainment<br>Project Adam</h2>
       </div>
       <p>A stealth survival game where leadership is the core mechanic, coming in 2027. I work on tooling, testing and animation systems.</p>
@@ -154,43 +191,6 @@
           <li>Running both integration directions as an A/B comparison</li>
         </ul>
         <div class="tags"><span>Motion Matching</span><span>Pose Search</span><span>UE 5.8</span></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="head">
-      <div class="title">
-        <p class="eyebrow">Studio work · 03</p>
-        <h2>Estoc Studios<br>Anno Dominis</h2>
-      </div>
-      <p>A co op survival RPG for Steam, 1 to 4 players over a listen server. As a freelance gameplay programmer I work across the game on mechanics, UI, replication and multiplayer bug fixing, delivered task by task with code review from the studio lead.</p>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <p class="eyebrow">Multiplayer</p>
-        <h3>Replicated campfire</h3>
-        <p>A rest point players share: claim a seat, sit down in sync for everyone in the session, and open a menu to rest, level up or craft.</p>
-        <ul>
-          <li>Server authoritative seat claiming, so each free seat goes to one player only</li>
-          <li>Sit, idle and stand montages kept in sync between host and clients</li>
-          <li>In world menu layered over a shared HUD used by 22 crafting stations, without modifying it</li>
-        </ul>
-        <div class="tags"><span>Blueprints</span><span>Replication</span><span>UMG</span></div>
-        <div class="links"><a href="https://m.twitch.tv/videos/2944310254" target="_blank" rel="noopener">Watch it live on Twitch ↗</a></div>
-      </article>
-      <article class="card">
-        <p class="eyebrow">Networking</p>
-        <h3>Multiplayer bug fixing</h3>
-        <p>Bugs that only show up on clients, each fix tested on both host and client before it ships.</p>
-        <ul>
-          <li>Client locomotion: walk speed and rotation computed on the owning client, removing a per tick RPC</li>
-          <li>Loot chest state replicated with RepNotify, so every player sees the same chest</li>
-          <li>Bow ammo validation with client feedback, and an event driven crafting UI</li>
-        </ul>
-        <div class="tags"><span>Replication</span><span>RPCs</span><span>Debugging</span></div>
       </article>
     </div>
   </div>
