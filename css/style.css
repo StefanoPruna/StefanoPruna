@@ -118,8 +118,8 @@ blockquote cite { display: block; margin-top: 14px; font-family: var(--mono); fo
 .game .mono { font-size: 11px; color: var(--muted); }
 .game h3 { font-size: 22px; line-height: 1.1; }
 .game p { font-size: 15px; }
-.game .links { display: flex; flex-wrap: wrap; gap: 14px; font-family: var(--mono); font-size: 13px; font-weight: 700; text-transform: uppercase; }
-.game .links a { color: var(--ink); }
+.game .links, .card .links { display: flex; flex-wrap: wrap; gap: 14px; font-family: var(--mono); font-size: 13px; font-weight: 700; text-transform: uppercase; }
+.game .links a, .card .links a { color: var(--ink); }
 .more { max-width: 70ch; font-size: 15px; }
 .more a { font-weight: 600; }
 
