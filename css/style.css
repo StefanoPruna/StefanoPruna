@@ -120,6 +120,7 @@ blockquote cite { display: block; margin-top: 14px; font-family: var(--mono); fo
 .game p { font-size: 15px; }
 .game .links, .card .links { display: flex; flex-wrap: wrap; gap: 14px; font-family: var(--mono); font-size: 13px; font-weight: 700; text-transform: uppercase; }
 .game .links a { color: var(--ink); }
+.card .links a { color: inherit; }
 .more { max-width: 70ch; font-size: 15px; }
 .more a { font-weight: 600; }
 
